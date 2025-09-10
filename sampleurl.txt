@@ -1,0 +1,6 @@
+https://www.google.com
+https://example.com
+http://secure-login-update.bankfreebonus.com/login
+http://192.168.0.1@phishingsite.com
+paypal.com.free-bonus.secure-login.co
+http://192.168.1.100
